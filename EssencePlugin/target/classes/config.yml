@@ -1,0 +1,22 @@
+rituals-enabled: false
+
+# Drop rates (base chance out of 100)
+drop-rates:
+  vampire:
+    base: 2
+    looting3: 8
+  werewolf:
+    base: 5
+    looting3: 20
+  phoenix:
+    base: 2
+    looting3: 8
+  yeti:
+    base: 5
+    looting3: 20
+  kitsune:
+    base: 5
+    looting3: 20
+  druid:
+    base: 10
+    looting3: 40

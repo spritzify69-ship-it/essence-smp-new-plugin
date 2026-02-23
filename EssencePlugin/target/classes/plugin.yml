@@ -1,0 +1,23 @@
+name: EssencePlugin
+version: 1.0.0
+main: com.essence.EssencePlugin
+api-version: '1.21'
+author: EssencePlugin
+description: 15 Divine Essences plugin with rituals, powers, and transformations
+
+commands:
+  essence:
+    description: Main essence command
+    usage: /essence <ability|ea|trust|rituals|creature|creaturecore|trophy|reset>
+    permission: essence.use
+
+permissions:
+  essence.use:
+    description: Allows use of essence abilities
+    default: true
+  essence.admin:
+    description: Allows admin essence commands
+    default: op
+
+
+softdepend: [LibsDisguises]
